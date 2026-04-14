@@ -1,0 +1,171 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e8]: architecture
+        - generic [ref=e9]:
+          - generic [ref=e10]: Insight Architect
+          - generic [ref=e11]: CEM Intelligence
+      - navigation [ref=e12]:
+        - link "analytics Demand Pool" [ref=e13] [cursor=pointer]:
+          - /url: /demands
+          - generic [ref=e14]: analytics
+          - generic [ref=e15]: Demand Pool
+        - link "target Research Goals" [ref=e16] [cursor=pointer]:
+          - /url: /research-goals
+          - generic [ref=e17]: target
+          - generic [ref=e18]: Research Goals
+        - link "map Experience Map" [ref=e19] [cursor=pointer]:
+          - /url: /experience-map
+          - generic [ref=e20]: map
+          - generic [ref=e21]: Experience Map
+        - link "assignment_turned_in Necessity Assessment" [ref=e22] [cursor=pointer]:
+          - /url: /assessment
+          - generic [ref=e23]: assignment_turned_in
+          - generic [ref=e24]: Necessity Assessment
+        - link "settings Settings" [ref=e25] [cursor=pointer]:
+          - /url: /settings
+          - generic [ref=e26]: settings
+          - generic [ref=e27]: Settings
+    - button "add New Analysis" [ref=e29] [cursor=pointer]:
+      - generic [ref=e30]: add
+      - text: New Analysis
+  - generic [ref=e31]:
+    - banner [ref=e32]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: search
+        - textbox "Search insights or goals..." [ref=e36]
+      - generic [ref=e37]:
+        - button "notifications" [ref=e38] [cursor=pointer]:
+          - generic [ref=e39]: notifications
+        - button "help_outline" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: help_outline
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: Alex Sterling
+            - paragraph [ref=e46]: Lead Strategist
+          - generic [ref=e103]: A
+    - main [ref=e48]:
+      - generic [ref=e278]:
+        - generic [ref=e279]:
+          - generic [ref=e280]:
+            - generic [ref=e281]: Active Objectives
+            - heading "Goal Inventory" [level=2] [ref=e282]
+          - generic [ref=e283]:
+            - generic [ref=e284] [cursor=pointer]:
+              - generic [ref=e285]:
+                - generic [ref=e286]: 已确认
+                - generic [ref=e287]: 2026/04/01
+              - heading "提升电商平台用户留存率" [level=3] [ref=e288]
+              - paragraph [ref=e289]: 当前电商平台的30日留存率仅为15%，显著低于行业平均水平25%。需要通过用户调研了解流失原因，优化产品体验。
+              - generic [ref=e290]:
+                - generic [ref=e292]: 张
+                - generic [ref=e294]: 李
+            - generic [ref=e295] [cursor=pointer]:
+              - generic [ref=e296]:
+                - generic [ref=e297]: 待确认
+                - generic [ref=e298]: Active
+                - generic [ref=e299]: 2026/04/08
+              - heading "银行APP老年用户体验优化" [level=3] [ref=e300]
+              - paragraph [ref=e301]: 随着老年用户群体增长，现有APP界面操作复杂，老年用户投诉率上升。需要调研老年用户需求，优化产品适老化设计。
+              - generic [ref=e304]: 王
+            - generic [ref=e305] [cursor=pointer]:
+              - generic [ref=e306]:
+                - generic [ref=e307]: 草稿
+                - generic [ref=e308]: 2026/04/10
+              - heading "智能家居产品市场认知调研" [level=3] [ref=e309]
+              - paragraph [ref=e310]: 公司计划推出新款智能家居产品，需要了解目标用户群体的需求和购买决策因素。
+        - generic [ref=e311]:
+          - generic [ref=e316]:
+            - generic [ref=e317]:
+              - generic [ref=e318]:
+                - generic [ref=e319]: RG-20260411-000001
+                - generic [ref=e320]: lock
+              - heading "提升电商平台用户留存率" [level=1] [ref=e321]
+            - generic [ref=e322]:
+              - button "delete Delete" [ref=e323] [cursor=pointer]:
+                - generic [ref=e324]: delete
+                - text: Delete
+              - button "Save Draft" [ref=e325] [cursor=pointer]
+              - button "Submit for Review" [ref=e326] [cursor=pointer]
+          - generic [ref=e327]:
+            - generic [ref=e328]:
+              - generic [ref=e329]:
+                - generic [ref=e330]:
+                  - generic [ref=e331]: description
+                  - text: Research Background
+                - generic [ref=e332]:
+                  - generic [ref=e333]:
+                    - button "format_bold" [ref=e334] [cursor=pointer]:
+                      - generic [ref=e335]: format_bold
+                    - button "format_italic" [ref=e336] [cursor=pointer]:
+                      - generic [ref=e337]: format_italic
+                    - button "format_list_bulleted" [ref=e338] [cursor=pointer]:
+                      - generic [ref=e339]: format_list_bulleted
+                    - button "auto_awesome" [ref=e341] [cursor=pointer]:
+                      - generic [ref=e342]: auto_awesome
+                  - paragraph [ref=e343]: 当前电商平台的30日留存率仅为15%，显著低于行业平均水平25%。需要通过用户调研了解流失原因，优化产品体验。
+              - generic [ref=e344]:
+                - generic [ref=e345]:
+                  - generic [ref=e346]: help_center
+                  - text: Research Questions
+                - generic [ref=e347]:
+                  - generic [ref=e348]:
+                    - generic [ref=e349]: "01"
+                    - paragraph [ref=e350]: 用户离开平台的主要原因是什么？
+                  - generic [ref=e351]:
+                    - generic [ref=e352]: "02"
+                    - paragraph [ref=e353]: 竞品平台哪些功能吸引用户？
+                  - generic [ref=e354]:
+                    - generic [ref=e355]: "03"
+                    - paragraph [ref=e356]: 用户对当前物流服务的满意度如何？
+                  - generic [ref=e357]:
+                    - generic [ref=e358]: "04"
+                    - paragraph [ref=e359]: 价格敏感度对用户留存的影响程度？
+                  - button "add_circle Add Research Question" [ref=e360] [cursor=pointer]:
+                    - generic [ref=e361]: add_circle
+                    - text: Add Research Question
+              - generic [ref=e362]:
+                - generic [ref=e363]:
+                  - generic [ref=e364]: insights
+                  - text: Expected Outcomes & Impact
+                - paragraph [ref=e365]: 形成用户留存优化建议报告，包含优先级排序的功能改进点，预计可提升留存率5-10个百分点。
+            - generic [ref=e366]:
+              - generic [ref=e367]:
+                - generic [ref=e368]: Core Stakeholders
+                - generic [ref=e369]:
+                  - generic [ref=e370]:
+                    - generic [ref=e372]: 张
+                    - generic [ref=e373]:
+                      - paragraph [ref=e374]: 张明
+                      - paragraph [ref=e375]: business_analyst
+                  - generic [ref=e376]:
+                    - generic [ref=e378]: 李
+                    - generic [ref=e379]:
+                      - paragraph [ref=e380]: 李华
+                      - paragraph [ref=e381]: business_analyst
+                - button "person_add Manage Stakeholders" [ref=e382] [cursor=pointer]:
+                  - generic [ref=e383]: person_add
+                  - text: Manage Stakeholders
+              - generic [ref=e384]:
+                - generic [ref=e385]: Research Window
+                - generic [ref=e386]:
+                  - generic [ref=e387]:
+                    - generic [ref=e388]:
+                      - generic [ref=e389]: calendar_today
+                      - generic [ref=e390]: Start
+                    - generic [ref=e391]: 2026-05-01
+                  - generic [ref=e392]:
+                    - generic [ref=e393]:
+                      - generic [ref=e394]: event_busy
+                      - generic [ref=e395]: Target
+                    - generic [ref=e396]: 2026-06-30
+              - generic [ref=e397]:
+                - generic [ref=e398]: Review Timeline
+                - generic [ref=e399]:
+                  - generic [ref=e402]:
+                    - paragraph [ref=e403]: 张明
+                    - paragraph [ref=e404]: Completed
+                  - generic [ref=e407]:
+                    - paragraph [ref=e408]: 李华
+                    - paragraph [ref=e409]: Completed

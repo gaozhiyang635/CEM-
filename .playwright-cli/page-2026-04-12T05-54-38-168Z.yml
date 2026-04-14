@@ -1,0 +1,82 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e8]: architecture
+        - generic [ref=e9]:
+          - generic [ref=e10]: Insight Architect
+          - generic [ref=e11]: CEM Intelligence
+      - navigation [ref=e12]:
+        - link "analytics Demand Pool" [ref=e13] [cursor=pointer]:
+          - /url: /demands
+          - generic [ref=e14]: analytics
+          - generic [ref=e15]: Demand Pool
+        - link "target Research Goals" [ref=e16] [cursor=pointer]:
+          - /url: /research-goals
+          - generic [ref=e17]: target
+          - generic [ref=e18]: Research Goals
+        - link "map Experience Map" [ref=e19] [cursor=pointer]:
+          - /url: /experience-map
+          - generic [ref=e20]: map
+          - generic [ref=e21]: Experience Map
+        - link "assignment_turned_in Necessity Assessment" [ref=e22] [cursor=pointer]:
+          - /url: /assessment
+          - generic [ref=e23]: assignment_turned_in
+          - generic [ref=e24]: Necessity Assessment
+        - link "settings Settings" [ref=e25] [cursor=pointer]:
+          - /url: /settings
+          - generic [ref=e26]: settings
+          - generic [ref=e27]: Settings
+    - button "add New Analysis" [ref=e29] [cursor=pointer]:
+      - generic [ref=e30]: add
+      - text: New Analysis
+  - generic [ref=e31]:
+    - banner [ref=e32]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: search
+        - textbox "Search insights or goals..." [ref=e36]
+      - generic [ref=e37]:
+        - button "notifications" [ref=e38] [cursor=pointer]:
+          - generic [ref=e39]: notifications
+        - button "help_outline" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: help_outline
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: Alex Sterling
+            - paragraph [ref=e46]: Lead Strategist
+          - generic [ref=e48]: A
+    - main [ref=e49]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: Active Objectives
+            - heading "Goal Inventory" [level=2] [ref=e55]
+          - generic [ref=e56]:
+            - generic [ref=e155] [cursor=pointer]:
+              - generic [ref=e156]:
+                - generic [ref=e157]: 草稿
+                - generic [ref=e158]: 2026/04/12
+              - heading "手机银行转账功能优化研究" [level=3] [ref=e159]
+              - paragraph [ref=e160]: 根据用户反馈和客服记录，当前手机银行的转账功能存在操作复杂、流程繁琐的问题。用户普遍反映转账时需要填写的信息过多，且界面不够直观。为提升用户体验，需要通过深入的用户调研来了解转账痛点，并针对性地进行优化。
+            - generic [ref=e163] [cursor=pointer]:
+              - generic [ref=e164]:
+                - generic [ref=e165]: 已确认
+                - generic [ref=e166]: 2026/04/01
+              - heading "提升电商平台用户留存率" [level=3] [ref=e167]
+              - paragraph [ref=e168]: 当前电商平台的30日留存率仅为15%，显著低于行业平均水平25%。需要通过用户调研了解流失原因，优化产品体验。
+            - generic [ref=e172] [cursor=pointer]:
+              - generic [ref=e173]:
+                - generic [ref=e174]: 待确认
+                - generic [ref=e175]: Active
+                - generic [ref=e176]: 2026/04/08
+              - heading "银行APP老年用户体验优化" [level=3] [ref=e177]
+              - paragraph [ref=e178]: 随着老年用户群体增长，现有APP界面操作复杂，老年用户投诉率上升。需要调研老年用户需求，优化产品适老化设计。
+            - generic [ref=e181] [cursor=pointer]:
+              - generic [ref=e182]:
+                - generic [ref=e183]: 草稿
+                - generic [ref=e184]: 2026/04/10
+              - heading "智能家居产品市场认知调研" [level=3] [ref=e185]
+              - paragraph [ref=e186]: 公司计划推出新款智能家居产品，需要了解目标用户群体的需求和购买决策因素。
+        - generic [ref=e86]:
+          - generic [ref=e87]: inventory_2
+          - paragraph [ref=e88]: Select a goal to view details

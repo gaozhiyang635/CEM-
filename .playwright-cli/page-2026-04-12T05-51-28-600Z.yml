@@ -1,0 +1,80 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e8]: architecture
+        - generic [ref=e9]:
+          - generic [ref=e10]: Insight Architect
+          - generic [ref=e11]: CEM Intelligence
+      - navigation [ref=e12]:
+        - link "analytics Demand Pool" [ref=e13] [cursor=pointer]:
+          - /url: /demands
+          - generic [ref=e14]: analytics
+          - generic [ref=e15]: Demand Pool
+        - link "target Research Goals" [active] [ref=e16] [cursor=pointer]:
+          - /url: /research-goals
+          - generic [ref=e17]: target
+          - generic [ref=e18]: Research Goals
+        - link "map Experience Map" [ref=e19] [cursor=pointer]:
+          - /url: /experience-map
+          - generic [ref=e20]: map
+          - generic [ref=e21]: Experience Map
+        - link "assignment_turned_in Necessity Assessment" [ref=e22] [cursor=pointer]:
+          - /url: /assessment
+          - generic [ref=e23]: assignment_turned_in
+          - generic [ref=e24]: Necessity Assessment
+        - link "settings Settings" [ref=e25] [cursor=pointer]:
+          - /url: /settings
+          - generic [ref=e26]: settings
+          - generic [ref=e27]: Settings
+    - button "add New Analysis" [ref=e29] [cursor=pointer]:
+      - generic [ref=e30]: add
+      - text: New Analysis
+  - generic [ref=e31]:
+    - banner [ref=e32]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: search
+        - textbox "Search insights or goals..." [ref=e36]
+      - generic [ref=e37]:
+        - button "notifications" [ref=e38] [cursor=pointer]:
+          - generic [ref=e39]: notifications
+        - button "help_outline" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: help_outline
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: Alex Sterling
+            - paragraph [ref=e46]: Lead Strategist
+          - generic [ref=e103]: A
+    - main [ref=e48]:
+      - generic [ref=e278]:
+        - generic [ref=e279]:
+          - generic [ref=e280]:
+            - generic [ref=e281]: Active Objectives
+            - heading "Goal Inventory" [level=2] [ref=e282]
+          - generic [ref=e283]:
+            - generic [ref=e284] [cursor=pointer]:
+              - generic [ref=e285]:
+                - generic [ref=e286]: 已确认
+                - generic [ref=e287]: 2026/04/01
+              - heading "提升电商平台用户留存率" [level=3] [ref=e288]
+              - paragraph [ref=e289]: 当前电商平台的30日留存率仅为15%，显著低于行业平均水平25%。需要通过用户调研了解流失原因，优化产品体验。
+              - generic [ref=e290]:
+                - generic [ref=e292]: 张
+                - generic [ref=e294]: 李
+            - generic [ref=e295] [cursor=pointer]:
+              - generic [ref=e296]:
+                - generic [ref=e297]: 待确认
+                - generic [ref=e298]: Active
+                - generic [ref=e299]: 2026/04/08
+              - heading "银行APP老年用户体验优化" [level=3] [ref=e300]
+              - paragraph [ref=e301]: 随着老年用户群体增长，现有APP界面操作复杂，老年用户投诉率上升。需要调研老年用户需求，优化产品适老化设计。
+              - generic [ref=e304]: 王
+            - generic [ref=e305] [cursor=pointer]:
+              - generic [ref=e306]:
+                - generic [ref=e307]: 草稿
+                - generic [ref=e308]: 2026/04/10
+              - heading "智能家居产品市场认知调研" [level=3] [ref=e309]
+              - paragraph [ref=e310]: 公司计划推出新款智能家居产品，需要了解目标用户群体的需求和购买决策因素。
+        - generic [ref=e313]:
+          - generic [ref=e314]: inventory_2
+          - paragraph [ref=e315]: Select a goal to view details

@@ -1,0 +1,100 @@
+- generic:
+  - generic:
+    - generic:
+      - complementary:
+        - generic:
+          - generic:
+            - generic:
+              - generic: architecture
+            - generic:
+              - generic: Insight Architect
+              - generic: CEM Intelligence
+          - navigation:
+            - link:
+              - /url: /demands
+              - generic: analytics
+              - generic: Demand Pool
+            - link:
+              - /url: /research-goals
+              - generic: target
+              - generic: Research Goals
+            - link:
+              - /url: /experience-map
+              - generic: map
+              - generic: Experience Map
+            - link:
+              - /url: /assessment
+              - generic: assignment_turned_in
+              - generic: Necessity Assessment
+            - link:
+              - /url: /settings
+              - generic: settings
+              - generic: Settings
+        - generic:
+          - button:
+            - generic: add
+            - text: New Analysis
+      - generic:
+        - banner:
+          - generic:
+            - generic:
+              - generic: search
+              - textbox:
+                - /placeholder: Search insights or goals...
+          - generic:
+            - button:
+              - generic: notifications
+            - button:
+              - generic: help_outline
+            - generic:
+              - generic:
+                - paragraph: Alex Sterling
+                - paragraph: Lead Strategist
+              - generic:
+                - generic: A
+        - main:
+          - generic:
+            - generic:
+              - generic:
+                - generic: map
+                - heading [level=2]: 体验地图
+                - paragraph: 可视化梳理用户全旅程，标记痛点/爽点/优化机会
+              - generic:
+                - generic:
+                  - heading [level=3]: 我的地图
+                  - button:
+                    - generic: add
+                    - text: 新建地图
+                - generic:
+                  - generic:
+                    - generic:
+                      - heading [level=4]: 电商平台用户旅程地图
+                      - generic: 已发布
+                    - paragraph: 描述用户在电商平台的完整购买旅程，包括认知、考虑、购买、使用和忠诚五个阶段
+                    - generic:
+                      - generic: 5 个阶段
+                      - generic: 1 个版本
+                  - generic:
+                    - generic:
+                      - heading [level=4]: 银行APP老年用户旅程
+                      - generic: 草稿
+                    - paragraph: 针对老年用户群体的银行APP使用旅程，识别适老化优化机会
+                    - generic:
+                      - generic: 2 个阶段
+                      - generic: 1 个版本
+  - dialog "新建体验地图" [ref=e197]:
+    - generic [ref=e198]:
+      - heading "新建体验地图" [level=2] [ref=e200]
+      - button [active] [ref=e201] [cursor=pointer]:
+        - img [ref=e202]
+    - generic [ref=e205]:
+      - generic [ref=e206]:
+        - generic [ref=e207]: 地图名称*
+        - textbox "地图名称*" [ref=e208]:
+          - /placeholder: 例如：电商平台用户旅程
+      - generic [ref=e209]:
+        - generic [ref=e210]: 描述
+        - textbox "描述此地图的目标和范围..." [ref=e211]
+      - generic [ref=e212]:
+        - button "取消" [ref=e213] [cursor=pointer]
+        - button "创建" [ref=e214] [cursor=pointer]

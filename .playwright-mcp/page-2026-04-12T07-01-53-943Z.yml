@@ -1,0 +1,256 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e8]: architecture
+        - generic [ref=e9]:
+          - generic [ref=e10]: Insight Architect
+          - generic [ref=e11]: CEM Intelligence
+      - navigation [ref=e12]:
+        - link "analytics Demand Pool" [ref=e13] [cursor=pointer]:
+          - /url: /demands
+          - generic [ref=e14]: analytics
+          - generic [ref=e15]: Demand Pool
+        - link "target Research Goals" [ref=e16] [cursor=pointer]:
+          - /url: /research-goals
+          - generic [ref=e17]: target
+          - generic [ref=e18]: Research Goals
+        - link "map Experience Map" [ref=e19] [cursor=pointer]:
+          - /url: /experience-map
+          - generic [ref=e20]: map
+          - generic [ref=e21]: Experience Map
+        - link "assignment_turned_in Necessity Assessment" [ref=e22] [cursor=pointer]:
+          - /url: /assessment
+          - generic [ref=e23]: assignment_turned_in
+          - generic [ref=e24]: Necessity Assessment
+        - link "settings Settings" [ref=e25] [cursor=pointer]:
+          - /url: /settings
+          - generic [ref=e26]: settings
+          - generic [ref=e27]: Settings
+    - button "add New Analysis" [ref=e29] [cursor=pointer]:
+      - generic [ref=e30]: add
+      - text: New Analysis
+  - generic [ref=e31]:
+    - banner [ref=e32]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: search
+        - textbox "Search insights or goals..." [ref=e36]
+      - generic [ref=e37]:
+        - button "notifications" [ref=e38] [cursor=pointer]:
+          - generic [ref=e39]: notifications
+        - button "help_outline" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: help_outline
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: Alex Sterling
+            - paragraph [ref=e46]: Lead Strategist
+          - generic [ref=e52]: A
+    - main [ref=e48]:
+      - generic [ref=e50]:
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - heading "Nexus Core" [level=1] [ref=e81]
+            - navigation [ref=e82]:
+              - link "Maps" [ref=e83] [cursor=pointer]:
+                - /url: "#"
+              - link "Insights" [ref=e84] [cursor=pointer]:
+                - /url: "#"
+              - link "Reports" [ref=e85] [cursor=pointer]:
+                - /url: "#"
+              - link "History" [ref=e86] [cursor=pointer]:
+                - /url: "#"
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - button "history" [ref=e89] [cursor=pointer]
+              - button "settings" [ref=e90] [cursor=pointer]
+              - button "notifications" [ref=e91] [cursor=pointer]
+            - button "Export" [ref=e92] [cursor=pointer]
+            - button "share Share" [ref=e93] [cursor=pointer]:
+              - generic [ref=e94]: share
+              - text: Share
+            - img "User Profile" [ref=e96]
+        - complementary [ref=e97]:
+          - generic [ref=e98]:
+            - heading "Journey Stages" [level=2] [ref=e99]
+            - paragraph [ref=e100]: Customer Lifecycle
+          - navigation [ref=e101]:
+            - generic [ref=e102] [cursor=pointer]:
+              - generic [ref=e103]: circle
+              - generic [ref=e104]: 认知阶段
+            - generic [ref=e105] [cursor=pointer]:
+              - generic [ref=e106]: circle
+              - generic [ref=e107]: 考虑阶段
+            - generic [ref=e108] [cursor=pointer]:
+              - generic [ref=e109]: circle
+              - generic [ref=e110]: 购买阶段
+            - generic [ref=e111] [cursor=pointer]:
+              - generic [ref=e112]: circle
+              - generic [ref=e113]: 使用阶段
+            - generic [ref=e114] [cursor=pointer]:
+              - generic [ref=e115]: circle
+              - generic [ref=e116]: 忠诚阶段
+          - button "add Add Stage" [ref=e118] [cursor=pointer]:
+            - generic [ref=e119]: add
+            - text: Add Stage
+          - generic [ref=e120]:
+            - generic [ref=e121] [cursor=pointer]:
+              - generic [ref=e122]: zoom_in
+              - generic [ref=e123]: Zoom In
+            - generic [ref=e124] [cursor=pointer]:
+              - generic [ref=e125]: zoom_out
+              - generic [ref=e126]: Zoom Out
+            - generic [ref=e127] [cursor=pointer]:
+              - generic [ref=e128]: filter_center_focus
+              - generic [ref=e129]: Reset Pan
+        - main [ref=e130]:
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - generic [ref=e133]: Project
+              - generic [ref=e134] [cursor=pointer]:
+                - heading "电商平台用户旅程地图" [level=1] [ref=e135]
+                - button "edit" [ref=e136]:
+                  - generic [ref=e137]: edit
+            - paragraph [ref=e138]: 描述用户在电商平台的完整购买旅程，包括认知、考虑、购买、使用和忠诚五个阶段
+          - generic [ref=e139]:
+            - generic [ref=e140]: Attributes
+            - generic [ref=e141]:
+              - generic [ref=e142]:
+                - generic [ref=e143]:
+                  - heading "认知阶段" [level=3] [ref=e144]
+                  - paragraph [ref=e145]: 2 touchpoints
+                - generic [ref=e146]:
+                  - button "edit" [ref=e147] [cursor=pointer]:
+                    - generic [ref=e148]: edit
+                  - button "delete" [ref=e149] [cursor=pointer]:
+                    - generic [ref=e150]: delete
+              - generic [ref=e152] [cursor=pointer]: add
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - generic [ref=e155]:
+                  - heading "考虑阶段" [level=3] [ref=e156]
+                  - paragraph [ref=e157]: 2 touchpoints
+                - generic [ref=e158]:
+                  - button "edit" [ref=e159] [cursor=pointer]:
+                    - generic [ref=e160]: edit
+                  - button "delete" [ref=e161] [cursor=pointer]:
+                    - generic [ref=e162]: delete
+              - generic [ref=e164] [cursor=pointer]: add
+            - generic [ref=e165]:
+              - generic [ref=e166]:
+                - generic [ref=e167]:
+                  - heading "购买阶段" [level=3] [ref=e168]
+                  - paragraph [ref=e169]: 2 touchpoints
+                - generic [ref=e170]:
+                  - button "edit" [ref=e171] [cursor=pointer]:
+                    - generic [ref=e172]: edit
+                  - button "delete" [ref=e173] [cursor=pointer]:
+                    - generic [ref=e174]: delete
+              - generic [ref=e176] [cursor=pointer]: add
+            - generic [ref=e177]:
+              - generic [ref=e178]:
+                - generic [ref=e179]:
+                  - heading "使用阶段" [level=3] [ref=e180]
+                  - paragraph [ref=e181]: 2 touchpoints
+                - generic [ref=e182]:
+                  - button "edit" [ref=e183] [cursor=pointer]:
+                    - generic [ref=e184]: edit
+                  - button "delete" [ref=e185] [cursor=pointer]:
+                    - generic [ref=e186]: delete
+              - generic [ref=e188] [cursor=pointer]: add
+            - generic [ref=e189]:
+              - generic [ref=e190]:
+                - generic [ref=e191]:
+                  - heading "忠诚阶段" [level=3] [ref=e192]
+                  - paragraph [ref=e193]: 2 touchpoints
+                - generic [ref=e194]:
+                  - button "edit" [ref=e195] [cursor=pointer]:
+                    - generic [ref=e196]: edit
+                  - button "delete" [ref=e197] [cursor=pointer]:
+                    - generic [ref=e198]: delete
+              - generic [ref=e200] [cursor=pointer]: add
+            - generic [ref=e201]: User Goals
+            - paragraph [ref=e203]: 认知阶段 - User goal placeholder
+            - paragraph [ref=e205]: 考虑阶段 - User goal placeholder
+            - paragraph [ref=e207]: 购买阶段 - User goal placeholder
+            - paragraph [ref=e209]: 使用阶段 - User goal placeholder
+            - paragraph [ref=e211]: 忠诚阶段 - User goal placeholder
+            - generic [ref=e212]: Touchpoints
+            - generic [ref=e213]:
+              - button "language 社交媒体广告" [ref=e214] [cursor=pointer]:
+                - generic [ref=e215]: language
+                - generic [ref=e216]: 社交媒体广告
+              - button "smartphone 搜索引擎优化" [ref=e217] [cursor=pointer]:
+                - generic [ref=e218]: smartphone
+                - generic [ref=e219]: 搜索引擎优化
+              - generic [ref=e220] [cursor=pointer]:
+                - generic [ref=e221]: add
+                - text: Add Touchpoint
+            - generic [ref=e222]:
+              - button "language 产品详情页浏览" [ref=e223] [cursor=pointer]:
+                - generic [ref=e224]: language
+                - generic [ref=e225]: 产品详情页浏览
+              - button "smartphone 对比竞品分析" [ref=e226] [cursor=pointer]:
+                - generic [ref=e227]: smartphone
+                - generic [ref=e228]: 对比竞品分析
+              - generic [ref=e229] [cursor=pointer]:
+                - generic [ref=e230]: add
+                - text: Add Touchpoint
+            - generic [ref=e231]:
+              - button "language 加入购物车" [ref=e232] [cursor=pointer]:
+                - generic [ref=e233]: language
+                - generic [ref=e234]: 加入购物车
+              - button "smartphone 使用优惠券" [ref=e236] [cursor=pointer]:
+                - generic [ref=e237]: smartphone
+                - generic [ref=e238]: 使用优惠券
+              - generic [ref=e239] [cursor=pointer]:
+                - generic [ref=e240]: add
+                - text: Add Touchpoint
+            - generic [ref=e241]:
+              - button "language 首次下单" [ref=e242] [cursor=pointer]:
+                - generic [ref=e243]: language
+                - generic [ref=e244]: 首次下单
+              - button "smartphone 物流跟踪查询" [ref=e245] [cursor=pointer]:
+                - generic [ref=e246]: smartphone
+                - generic [ref=e247]: 物流跟踪查询
+              - generic [ref=e248] [cursor=pointer]:
+                - generic [ref=e249]: add
+                - text: Add Touchpoint
+            - generic [ref=e250]:
+              - button "language 会员专享活动" [ref=e251] [cursor=pointer]:
+                - generic [ref=e252]: language
+                - generic [ref=e253]: 会员专享活动
+              - button "smartphone 积分兑换礼品" [ref=e254] [cursor=pointer]:
+                - generic [ref=e255]: smartphone
+                - generic [ref=e256]: 积分兑换礼品
+              - generic [ref=e257] [cursor=pointer]:
+                - generic [ref=e258]: add
+                - text: Add Touchpoint
+            - generic [ref=e259]: Emotions
+            - generic [ref=e261]:
+              - img [ref=e266]
+              - generic [ref=e272]: Satisfied
+              - generic [ref=e273]: Frustrated
+            - generic [ref=e274]: Pain Points
+            - paragraph [ref=e276]: No critical pain points
+            - paragraph [ref=e278]: No critical pain points
+            - generic [ref=e280]:
+              - generic [ref=e281]:
+                - generic [ref=e282]: warning
+                - generic [ref=e283]: "4"
+              - paragraph [ref=e284]: 支付流程步骤过多，导致部分用户放弃购买
+            - paragraph [ref=e286]: No critical pain points
+            - paragraph [ref=e288]: No critical pain points
+        - generic [ref=e289]:
+          - generic [ref=e299]: NAVIGATOR
+          - generic [ref=e300]:
+            - button "undo" [ref=e301] [cursor=pointer]:
+              - generic [ref=e302]: undo
+            - button "redo" [ref=e303] [cursor=pointer]:
+              - generic [ref=e304]: redo
+            - button "add" [ref=e306] [cursor=pointer]:
+              - generic [ref=e307]: add
+            - generic [ref=e308]: 100%
+            - button "remove" [ref=e309] [cursor=pointer]:
+              - generic [ref=e310]: remove
+            - button "map" [ref=e312] [cursor=pointer]:
+              - generic [ref=e313]: map

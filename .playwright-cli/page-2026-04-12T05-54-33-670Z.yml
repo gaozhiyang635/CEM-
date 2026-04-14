@@ -1,0 +1,156 @@
+- generic:
+  - generic:
+    - generic:
+      - complementary:
+        - generic:
+          - generic:
+            - generic:
+              - generic: architecture
+            - generic:
+              - generic: Insight Architect
+              - generic: CEM Intelligence
+          - navigation:
+            - link:
+              - /url: /demands
+              - generic: analytics
+              - generic: Demand Pool
+            - link:
+              - /url: /research-goals
+              - generic: target
+              - generic: Research Goals
+            - link:
+              - /url: /experience-map
+              - generic: map
+              - generic: Experience Map
+            - link:
+              - /url: /assessment
+              - generic: assignment_turned_in
+              - generic: Necessity Assessment
+            - link:
+              - /url: /settings
+              - generic: settings
+              - generic: Settings
+        - generic:
+          - button:
+            - generic: add
+            - text: New Analysis
+      - generic:
+        - banner:
+          - generic:
+            - generic:
+              - generic: search
+              - textbox:
+                - /placeholder: Search insights or goals...
+          - generic:
+            - button:
+              - generic: notifications
+            - button:
+              - generic: help_outline
+            - generic:
+              - generic:
+                - paragraph: Alex Sterling
+                - paragraph: Lead Strategist
+              - generic:
+                - generic: A
+        - main:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Active Objectives
+                  - heading [level=2]: Goal Inventory
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: 已确认
+                      - generic: 2026/04/01
+                    - heading [level=3]: 提升电商平台用户留存率
+                    - paragraph: 当前电商平台的30日留存率仅为15%，显著低于行业平均水平25%。需要通过用户调研了解流失原因，优化产品体验。
+                    - generic:
+                      - generic:
+                        - generic: 张
+                      - generic:
+                        - generic: 李
+                  - generic:
+                    - generic:
+                      - generic: 待确认
+                      - generic: Active
+                      - generic: 2026/04/08
+                    - heading [level=3]: 银行APP老年用户体验优化
+                    - paragraph: 随着老年用户群体增长，现有APP界面操作复杂，老年用户投诉率上升。需要调研老年用户需求，优化产品适老化设计。
+                    - generic:
+                      - generic:
+                        - generic: 王
+                  - generic:
+                    - generic:
+                      - generic: 草稿
+                      - generic: 2026/04/10
+                    - heading [level=3]: 智能家居产品市场认知调研
+                    - paragraph: 公司计划推出新款智能家居产品，需要了解目标用户群体的需求和购买决策因素。
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: inventory_2
+                    - paragraph: Select a goal to view details
+  - dialog "新建研究目标" [ref=e90]:
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - heading "新建研究目标" [level=2] [ref=e93]
+        - paragraph [ref=e94]: 填写以下信息创建新的研究目标
+      - button [ref=e95] [cursor=pointer]:
+        - img [ref=e96]
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]: 研究目标标题*
+        - textbox "研究目标标题*" [ref=e102]:
+          - /placeholder: 请输入目标标题（最多100字符）
+          - text: 手机银行转账功能优化研究
+      - generic [ref=e103]:
+        - generic [ref=e104]: 研究背景 *
+        - textbox "请详细描述研究背景（至少50字符）" [ref=e105]: 根据用户反馈和客服记录，当前手机银行的转账功能存在操作复杂、流程繁琐的问题。用户普遍反映转账时需要填写的信息过多，且界面不够直观。为提升用户体验，需要通过深入的用户调研来了解转账痛点，并针对性地进行优化。
+        - paragraph [ref=e106]: 102/50 字符
+      - generic [ref=e107]:
+        - generic [ref=e108]: 研究问题 *
+        - paragraph [ref=e109]: 请至少填写3条研究问题，每条至少10字符
+        - textbox "问题 1" [ref=e111]: 用户在进行转账操作时最常遇到的问题是什么？
+        - textbox "问题 2" [ref=e113]: 用户对转账流程中的哪些步骤感到困惑或不满？
+        - textbox "问题 3" [ref=e115]: 用户期望的转账流程应该是怎样的？
+        - button "+ 添加问题" [ref=e116] [cursor=pointer]
+      - generic [ref=e117]:
+        - generic [ref=e118]: 预期成果
+        - textbox "请描述预期的调研成果" [ref=e119]
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - generic [ref=e122]: 调研开始日期*
+          - textbox [ref=e123]:
+            - /placeholder: 选择日期
+            - text: 2026-05-01
+        - generic [ref=e124]:
+          - generic [ref=e125]: 调研结束日期*
+          - textbox [ref=e126]:
+            - /placeholder: 选择日期
+            - text: 2026-06-30
+      - generic [ref=e127]:
+        - generic [ref=e128]: 干系人 *
+        - generic [ref=e129]:
+          - button "张 张明" [active] [ref=e130] [cursor=pointer]:
+            - generic [ref=e132]: 张
+            - generic [ref=e133]: 张明
+          - button "李 李华" [ref=e134] [cursor=pointer]:
+            - generic [ref=e136]: 李
+            - generic [ref=e137]: 李华
+          - button "王 王芳" [ref=e138] [cursor=pointer]:
+            - generic [ref=e140]: 王
+            - generic [ref=e141]: 王芳
+          - button "刘 刘强" [ref=e142] [cursor=pointer]:
+            - generic [ref=e144]: 刘
+            - generic [ref=e145]: 刘强
+      - generic [ref=e146]:
+        - generic [ref=e147]: 预算金额
+        - spinbutton "预算金额" [ref=e148]
+      - generic [ref=e149]:
+        - generic [ref=e150]: 备注
+        - textbox "其他补充说明" [ref=e151]
+      - generic [ref=e152]:
+        - button "取消" [ref=e153] [cursor=pointer]
+        - button "创建目标" [ref=e154] [cursor=pointer]
