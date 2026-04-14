@@ -23,6 +23,7 @@ const navItems: NavItem[] = [
   { path: '/surveys', label: '调研问卷与分发', icon: 'description' },
   { path: '/data-processing', label: '数据处理与BI', icon: 'insights' },
   { path: '/insight-reports', label: '洞察报告', icon: 'article' },
+  { path: '/closed-loop-tasks', label: '闭环任务', icon: 'task_alt' },
   { path: '/knowledge-base', label: '知识库资产', icon: 'library_books' },
   { path: '/settings', label: '系统设置', icon: 'settings' },
 ]

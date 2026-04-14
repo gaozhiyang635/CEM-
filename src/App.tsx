@@ -11,6 +11,8 @@ import DataCollectionPage from '@/pages/DataCollectionPage'
 import DataProcessingPage from '@/pages/DataProcessingPage'
 import InsightReportPage from '@/pages/InsightReportPage'
 import KnowledgeBasePage from '@/pages/KnowledgeBasePage'
+import ClosedLoopTaskPage from '@/pages/ClosedLoopTaskPage'
+import TaskDetail from '@/components/closed-loop-task/TaskDetail'
 
 function App() {
   return (
@@ -30,6 +32,8 @@ function App() {
         <Route path="/data-processing" element={<DataProcessingPage />} />
         <Route path="/insight-reports" element={<InsightReportPage />} />
         <Route path="/knowledge-base" element={<KnowledgeBasePage />} />
+        <Route path="/closed-loop-tasks" element={<ClosedLoopTaskPage />} />
+        <Route path="/closed-loop-tasks/:id" element={<TaskDetail />} />
       </Routes>
     </Layout>
   )
